@@ -1,0 +1,14 @@
+[project]
+name = "multi-agent-investment"
+version = "0.1.0"
+description = "Multi-Agent collaborative A-share investment decision system powered by LangGraph + DeepSeek"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=0.3",
+    "langgraph>=0.2",
+    "langchain-openai>=0.2",
+    "akshare",
+    "streamlit",
+    "python-dotenv",
+    "pandas",
+]
